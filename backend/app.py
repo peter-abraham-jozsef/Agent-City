@@ -1,7 +1,7 @@
 import os
 import httpx
 from fastapi import FastAPI,HTTPException
-from db import ChatRequest
+from backend.db import ChatRequest
 app=FastAPI()
 
 @app.post("/api/chat")
