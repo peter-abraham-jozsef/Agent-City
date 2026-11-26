@@ -1,15 +1,10 @@
-import './index.css'
-import Page from '@/components/Page'
-import {ChatDemo} from '@/components/Chat/ChatDemo'
-import {TeamSwitcher} from '@/components/Sidebar/TeamSwitcher'
-function App() {
+import AppShell from '@/components/layout/AppShell'
+import ChatPage from '@/pages/ChatPage'
 
+export default function App() {
   return (
-    <Page >
-    <ChatDemo />
-    </Page>
-
+    <AppShell title="Chat">
+      <ChatPage />
+    </AppShell>
   )
-      
 }
-  export default App
